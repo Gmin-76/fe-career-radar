@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-07T02:20:15.415498+00:00",
+ "updated": "2026-12-08T07:00:39.819138+00:00",
  "jobs": [
+  {
+   "company": "lam",
+   "title": "Production Planner/Master Scheduler 1 (Fixed Term)",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557578700",
+   "posted": "2026-12-08",
+   "text": "Operations",
+   "id": "lamproductionplannermasterscheduler1fixedtermkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "lam",
+   "title": "Administrative Assistant 3",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557072910",
+   "posted": "2026-11-11",
+   "text": "Administration",
+   "id": "lamadministrativeassistant3kryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "lam",
+   "title": "Customer Service Representative(Fixed Term)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557525732",
+   "posted": "2026-12-07",
+   "text": "Customer Support",
+   "id": "lamcustomerservicerepresentativefixedtermkryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "lam",
+   "title": "[신입/경력] Deposition Laboratory Service Engineer for KTC R&D Center",
+   "location": "KR-Yongin-03 (3259)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557376985",
+   "posted": "2026-12-03",
+   "text": "Engineering/Technology",
+   "id": "lam신입경력depositionlaboratoryserviceengineerforktcrdcenterkryongin033259",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "amat",
+   "title": "Director, AIx Field Service Engineer",
+   "location": "Bundang,KOR",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/BundangKOR/Director--AIx-Field-Service-Engineer_R2622955",
+   "posted": "Posted 30+ Days Ago",
+   "id": "amatdirectoraixfieldserviceengineerbundang",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "amat",
+   "title": "[IT Customer Engineer] Tool Computing & Server Infrastructure for PDC",
+   "location": "Icheon-Godam,KOR",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Icheon-GodamKOR/XMLNAME--IT-Customer-Engineer--Tool-Computing---Server-Infrastructure-for-PDC_R2626181",
+   "posted": "Posted 30+ Days Ago",
+   "id": "amatitcustomerengineertoolcomputingserverinfrastructureforpdcicheongodam",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "amat",
+   "title": "PDC(PROVision) Process Support Engineer",
+   "location": "CheongJu,KOR",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/CheongJuKOR/PDC-PROVision--Process-Support-Engineer_R2626746",
+   "posted": "Posted 26 Days Ago",
+   "id": "amatpdcprovisionprocesssupportengineercheongju",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-08"
+  },
   {
    "company": "lam",
    "title": "Sr. Manager, Lam Capital & Corporate Development in Korea",
@@ -29,12 +117,12 @@
   },
   {
    "company": "lam",
-   "title": "Supplier/Vendor QA Engineer 4",
+   "title": "Program/Project Manager 1",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555279804",
-   "posted": "2026-08-11",
-   "text": "Supply Chain",
-   "id": "lamsuppliervendorqaengineer4krosan043815",
+   "url": "https://careers.lamresearch.com/careers/job/1099555961343",
+   "posted": "2026-09-04",
+   "text": "Program and Project Management",
+   "id": "lamprogramprojectmanager1krosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -42,12 +130,12 @@
   },
   {
    "company": "lam",
-   "title": "Program/Project Manager 1",
+   "title": "Supplier/Vendor QA Engineer 4",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555961343",
-   "posted": "2026-09-04",
-   "text": "Program and Project Management",
-   "id": "lamprogramprojectmanager1krosan043815",
+   "url": "https://careers.lamresearch.com/careers/job/1099555279804",
+   "posted": "2026-08-11",
+   "text": "Supply Chain",
+   "id": "lamsuppliervendorqaengineer4krosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -81,19 +169,6 @@
   },
   {
    "company": "lam",
-   "title": "Laboratory Service Engineer 2",
-   "location": "KR-Yongin-03 (3259)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557376985",
-   "posted": "2026-12-03",
-   "text": "Engineering/Technology",
-   "id": "lamlaboratoryserviceengineer2kryongin033259",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "company": "lam",
    "title": "L&D Specialist (Fixed Term)",
    "location": "KR-Yongin-02 (3821)",
    "url": "https://careers.lamresearch.com/careers/job/1099557309372",
@@ -110,21 +185,9 @@
    "title": "Director, Business Management - Korea",
    "location": "Santa Clara,CA",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Director--Business-Management---Korean-Speaker_R2635149",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "text": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Salary: $189,000.00 - $260,000.00 Location: Santa Clara,CA You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Key Responsibilities Provides strategic direction for the Business Management team and may manage managers for multiple customers and regions. Primary interface between sales and BU. Bilingual in English and Korean. Responsible to forecast, and deliver to booking, revenue and gross margin commits. Formulates, integrates, and drives division strategy for assigned account(s) and region(s). Responsible for achieving specific Market Share (%) goals. Understands customer roadmaps and HVPs and ensures product development priorities address HVPs. Positions division products in line with customer/competitive landscape. Key contributor to red teams competitive analysis. Participates in Large Order committee - Provides pricing margin and scorecard details. Primary point of contact for BU/Division GMs for customer status and strategy. Owns management level customer interaction. Partners with Sales and other BUs on product(s) pricing structure for order closure. Leads pricing strategy to introduce product enhancements to increase margin. Handles complex negotiations Directs content preparation and strategy for Customer Technical Review Meetings. Periodically presents state of the business results to BU management. Manages and develops managers and employees and multiple projects/ programs for the Business Mgmt. organization Functional Knowledge Demonstrates broad and comprehensive understanding of different systems, theories and practices Business Expertise Applies broad industry and commercial awareness to drive financial and operational performance across business unit, department or sub-functions Leadership Leads through subordinate managers of managers; executes segment/functional business plans and contributes to the development of segment/functional strategy Problem Solving Directs the resolution of highly complex or unusual business problems applying advanced analytical thought and judgment Impact Guided by segment/functional strategy, impacts results of a department, business unit or sub-function or facilitates the work done by other segments/functions by providing support to impact the business Interpersonal Skills Negotiates and influences the opinions of others at the senior executive level and in external organizations; exercises sensitivity to the audience Position requires understanding of Applied Materials global Standards of Business Conduct and compliance with these standards at all times. This includes demonstrating the highest level of ethical conduct reflecting Applied Materials' core values. Additional Information Time Type: Full time Employee Type: Assignee / Regular Travel: Yes, 20% of the Time Relocation Eligible: No The salary offered to a selected candidate will be based on multiple factors including location",
    "id": "amatdirectorbusinessmanagementkoreasantaclara",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "company": "amat",
-   "title": "Epitaxy/FEP Process Support Engineer",
-   "location": "Icheon-Gwango,KOR",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Icheon-GwangoKOR/Epitaxy-FEP-Process-Support-Engineer_R2625813-1",
-   "posted": "Posted 30+ Days Ago",
-   "id": "amatepitaxyfepprocesssupportengineericheongwango",
    "sources": [
     "회사 채용페이지"
    ],
@@ -161,7 +224,7 @@
    "title": "IMS(Integrated Materials Solution) Engineer",
    "location": "Hwaseong-Lucestar,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-LucestarKOR/IMS-Integrated-Materials-Solution--Engineer_R2634710-1",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "text": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Location: Hwaseong-Lucestar,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . As a Process Support Engineer (PSE), you'll play a critical role in guiding products through their entire lifecycle, from initial concept to final qualification. You will provide high-visibility customer support through on-site installations, system diagnoses, and the service and repair of complex systems and equipment. PSEs work closely with customers and R&D teams to develop leading-edge processes used to manufacture advanced semiconductor chips, and create hypothesis experiments and design of experiments (DOEs). You'll analyze data with statistics and compile reports with high-level conclusions on technically challenging process engineering experiments. Additionally, you will troubleshoot complex problems, perform root cause analyses, and resolve difficult process engineering and customer product issues. Process Support Engineers work across technologies such as: Chemical Vapor Deposition, Atomic Layer Deposition, Plasma Reactive Ion Etch, Physical Vapor Deposition, Anneal and Implant. As an IMS (Integrated Materials Solutions) Engineer, you will play a critical role in developing and expanding IMS engineering and business opportunities in Korea. This position goes beyond optimizing individual unit processes. You will develop a deep understanding of customer device architectures, process integration challenges, technology roadmaps, and manufacturing requirements across Memory and Logic semiconductor technologies, and identify where integrated materials and process solutions can create differentiated customer value. The ideal candidate is a semiconductor professional with strong Process Integration (PI) experience who can think beyond individual process modules and understand technology challenges at the device, integration, and manufacturing system levels. Leverage deep Memory and Logic Process Integration expertise to understand customer technology inflections, strengthen strategic customer engagement, and identify differentiated IMS opportunities that drive customer success and long-term business growth for Applied Materials. Candidates with hands-on experience in Memory and/or Logic Process Integration are highly preferred, as they will play a key role in identifying complex technology interactions and developing differentiated IMS solutions across process boundaries. Customer Technology Engagement Develop deep insight into customer device integration strategies, technology inflections, and roadmap transitions across Memory and Logic technologies. Utilize process integration expertise to engage customers at a system and device level, establishing Applied Materials as a trusted technology partner rather than a single product supplier. Identify emerging customer challenges during technology transitions and translate them into proactive IMS devel",
    "id": "amatimsintegratedmaterialssolutionengineerhwaseonglucestar",
    "sources": [
@@ -174,7 +237,8 @@
    "title": "Project/Program Management",
    "location": "Hwaseong-Lucestar,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-LucestarKOR/Project-Program-Manager_R2632930-1",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
+   "text": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Location: Hwaseong-Lucestar,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Job Description (Project Management) Reporting to the SPO (Strategic Program Office) Ops Manager, This role will support & co-lead Global SPO project/program managements and facilitate cadence, alignment with FSO (Field Service Organization) leaders and field teams to enable the organization to successfully deliver its strategies. The role will also lead effective communication across the FSO teams as well as other local and HQ stake holders to drive organizational priorities and deliver the DOW. At a time of growth and transformation of the business at Applied Materials, this is a critical key role for FSO productivity, field service readiness and efficiency. This position will be located in Bundang Korea HQ office. Key Responsibilities Ensures that specific project and program objectives are defined for areas of responsibility, and that necessary preliminary activities (e.g., determination of outcomes, milestones, viability studies, and resource planning, among others) are completed to allow for effectiveness and focus during later stages of completion. Ensures that all projects and programs assigned are completed in accordance with predetermined requirements, with specific attention to product/process specifications, project/program costs, resource utilization, and timeliness for completion. Ensures that all phases of project, program and/or process development are documented, and that information required in other functional areas is reported, disseminated, or transferred, as appropriate. Ensures compliance with Company policies regarding Engineering/Lab notebooks, patents, confidentiality, and safety. Work closely with FSO team to provide guidance and co-develop regular reports that meet and exceed company expectations. Ensures project/program objectives are implemented and well executed by FSO, resulting in successful SPO KPI. Deliver insights, leadership, and drive solutions to problems that may be overlooked which includes KPI that can improve field service readiness, gross margin, engineer utilization and productivity. Proactively collaborate with cross-functional teams within region and HQ to provide decision making, change management actions. Spearheads research and development of new technologies, as appropriate, and ensures that newly created processes, designs, and/or methodologies are incorporated into Applied Materials products/services, and/or disseminated to other areas as needed. Qualification & Requirement Ability to act as a key influencer, change agent, and proactively seek continuous process improvement. Excellent communication (written and verbal), disciplined, and responsive. Ability to observe, provide clear intent to develop team and build trust among colleagues, Team player. Field knowledge, understanding of service (manu",
    "id": "amatprojectprogrammanagementhwaseonglucestar",
    "sources": [
     "회사 채용페이지"
@@ -238,7 +302,7 @@
    "title": "Customer and Commercial Operations Specialist",
    "location": "Bundang,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/BundangKOR/Customer-and-Commercial-Operations-Specialist_R2631961",
-   "posted": "Posted 20 Days Ago",
+   "posted": "Posted 21 Days Ago",
    "text": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Location: Bundang,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Applied Materials Korea GCC (Global Customer Contact Center)에서 Customer and Commercial Operations Specialist를 채용하고 있습니다. Applied Materials 한국 고객들을 위한 365일 24시간 Single Contact Point로 반도체 부품과 서비스 요청에 대한 대응을 담당합니다. 주요 업무 고객 요청에 대한 견적(Quotation) 및 영업 기회(Opportunity) 생성 지원 ERP 시스템 내 견적서 및 주문 정보(Sales Order) 생성 및 정확한 데이터 관리 고객의 반도체 부품 및 서비스 요청 접수 및 대응 고객 요구사항이 원활하게 처리될 수 있도록 관련 부서와 협업 및 에스컬레이션 수행 고객 만족도 향상을 위한 이슈 관리 및 커뮤니케이션 지원 지원자격 6일 단위 교대 근무 가능자 영어 커뮤니케이션 가능자 근무형태 탄력적 근로시간제 운영 (2주 기준 80시간) 6일 단위 교대 근무 운영 3일 주간 근무 → 1일 야간 근무 → 2일 휴무 [주/주/주/야/휴/휴] 주간 근무 07:00 ~ 19:00 08:00 ~ 20:00 09:00 ~ 21:00 08:00 ~ 22:00 15:00 ~ 21:00 ※ 휴게시간 포함 ※ 근무 스케줄에 따라 변동 가능 야간 근무 19:00 ~ 07:00 휴게시간 2시간 포함 야간 근무 시 재택근무 운영 기타 주말 및 공휴일 포함 동일한 6일 단위 교대 근무 적용 Applied Materials Korea GCC (Global Customer Contact Center) is seeking a Customer and Commercial Operations Specialist. As the primary point of contact for Applied Materials customers in Korea, you will support semiconductor parts and service requests through a 24/7/365 customer support operation, ensuring timely communication and high-quality customer service. Key Responsibilities Support the creation of quotations and sales opportunities in the ERP system. Create and maintain accurate quotations and sales orders in the ERP system. Receive and respond to customer requests for semiconductor parts and services. Collaborate with internal teams and escalate issues to ensure customer requirements are met. Support issue management and customer communications to enhance customer satisfaction. Qualifications Available to work a six-day rotating shift schedule. Able to communicate effectively in English Working Schedule Flexible working hour system (80 hours over a two-week period) Six-day rotating shift schedule: Three Day Shifts → One Night Shift → Two Days Off [Day / Day / Day / Night / Off / Off] Day Shifts 07:00 - 19:00 08:00 - 20:00 09:00 - 21:00 08:00 - 22:00 15:00 - 21:00 Break times included. Day shift schedules may vary depending on the roster. Night Shift 19:00 - 07:00 Includes 2 hours of break time Work from home during night shifts Additional Information The same rotating shift schedule applies on weekends and public holidays. Additional Information Time Type: Full time Employee Type: New College Grad Travel: Yes, 10% of the Time Relocation Eligible: No Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law.",
    "id": "amatcustomerandcommercialoperationsspecialistbundang",
    "sources": [
@@ -280,19 +344,6 @@
    "posted": "2026-11-11",
    "text": "Supply Chain",
    "id": "lamstrategiccommoditymgr5krosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "company": "lam",
-   "title": "Yongin Admin",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557072910",
-   "posted": "2026-11-11",
-   "text": "Administration",
-   "id": "lamyonginadminkryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -356,6 +407,7 @@
    "location": "Hwaseong-Lucestar,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-LucestarKOR/FEP-EPI-Account-Sales_R2620723",
    "posted": "Posted 30+ Days Ago",
+   "text": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Location: Hwaseong-Lucestar,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Key Responsibilities As the account owner, represents the company to the customer and the customer to the company in all sales-oriented activities. Identifies customer needs and develops/implements sales strategies Calls on existing or new customer to present Applied product and services offerings; coordinates customer demonstrations with product business group representatives Communicate and present Applied Materials’ product roadmaps and capabilities to the customer, as well as communicating and presenting the customer’s technology needs to product business group representatives Prepares pricing quotes; negotiates to final price and submits documentation to book order. Conducts follow-up on accounts receivables Maintains appropriate coverage and documentation for all assigned customers. Maintains summaries of customer visits. Develops customer specific action plans and completes them on a timely basis. Functional Knowledge Demonstrates conceptual and practical expertise in own discipline and basic knowledge of related disciplines Business Expertise Has knowledge of best practices and how own area integrates with others; is aware of the competition and the factors that differentiate them in the market Leadership Acts as a resource for colleagues with less experience; may lead small projects with manageable risks and resource requirements Problem Solving Solves complex problems; takes a new perspective on existing solutions; exercises judgment based on the analysis of multiple sources of information Impact Impacts a range of customer, operational, project or service activities within own team and other related teams; works within broad guidelines and policies Interpersonal Skills Explains difficult or sensitive information; works to build consensus Additional Information Time Type: Full time Employee Type: Assignee / Regular Travel: Yes, 20% of the Time Relocation Eligible: No Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law.",
    "id": "amatfepepiaccountsaleshwaseonglucestar",
    "sources": [
     "회사 채용페이지"
@@ -389,12 +441,12 @@
   },
   {
    "company": "lam",
-   "title": "Corporate Attorney",
+   "title": "TA Recruiting Specialist (Fixed-term)",
    "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556494663",
-   "posted": "2026-10-19",
-   "text": "Legal",
-   "id": "lamcorporateattorneykryongin023821",
+   "url": "https://careers.lamresearch.com/careers/job/1099556383865",
+   "posted": "2026-10-26",
+   "text": "Human Resources",
+   "id": "lamtarecruitingspecialistfixedtermkryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -402,12 +454,12 @@
   },
   {
    "company": "lam",
-   "title": "TA Recruiting Specialist (Fixed-term)",
+   "title": "Corporate Attorney",
    "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556383865",
-   "posted": "2026-10-26",
-   "text": "Human Resources",
-   "id": "lamtarecruitingspecialistfixedtermkryongin023821",
+   "url": "https://careers.lamresearch.com/careers/job/1099556494663",
+   "posted": "2026-10-19",
+   "text": "Legal",
+   "id": "lamcorporateattorneykryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -470,6 +522,7 @@
    "location": "Hwaseong-Lucestar,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-LucestarKOR/Advanced-Packaging-Process-Support-Engineer_R2622669",
    "posted": "Posted 30+ Days Ago",
+   "text": "Who We Are Applied Materials is a global leader in materials engineering solutions used to produce virtually every new chip and advanced display in the world. We design, build and service cutting-edge equipment that helps our customers manufacture display and semiconductor chips – the brains of devices we use every day. As the foundation of the global electronics industry, Applied enables the exciting technologies that literally connect our world – like AI and IoT. If you want to push the boundaries of materials science and engineering to create next generation technology, join us to deliver material innovation that changes the world. What We Offer Location: Hwaseong-Lucestar,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . As a Process Support Engineer (PSE), you'll play a critical role in guiding products through their entire lifecycle, from initial concept to final qualification. You will provide high-visibility customer support through on-site installations, system diagnoses, and the service and repair of complex systems and equipment. PSEs work closely with customers and R&D teams to develop leading-edge processes used to manufacture advanced semiconductor chips, and create hypothesis experiments and design of experiments (DOEs). You'll analyze data with statistics and compile reports with high-level conclusions on technically challenging process engineering experiments. Additionally, you will troubleshoot complex problems, perform root cause analyses, and resolve difficult process engineering and customer product issues. Process Support Engineers work across technologies such as: Chemical Vapor Deposition, Atomic Layer Deposition, Plasma Reactive Ion Etch, Physical Vapor Deposition, Anneal and Implant. Role Responsibilities: Provide high-visibility customer support through on-site installations, system diagnoses, and the service and repair of complex systems and equipment Work closely with the customer to develop leading-edge processes used to manufacture the most advanced semiconductor chips, many of which are inside everyday electronic devices Create hypothesis experiments and design of experiments (DOE); analyze data with statistics; and compile reports with high-level conclusions on technically challenging process engineering experiments Troubleshoot complex problems; perform multiple root cause analysis; and resolve a variety of difficult process engineering and customer product issues Communicate with both internal stakeholders and the customer to achieve goals with a focus on building relationships and establishing trust Apply your growing knowledge of the company’s processes and customers to help solve a range of problems and analyze possible solutions Minimum Qualifications: Bachelor’s degree in chemistry/ physics, materials engineering, electrical engineering, optoelectronics or related field 2–4 years of experience in the semiconductor fab or equipment industry Communication proficiency in English language Preferred Qualifications: Master’s degree or PhD in a related field Additional Information Time Type: Full time Employee Type: Assignee / Regular Travel: Yes, 20% of the Time Relocation Eligible: Yes Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age,",
    "id": "amatadvancedpackagingprocesssupportengineerhwaseonglucestar",
    "sources": [
     "회사 채용페이지"
@@ -543,12 +596,51 @@
   },
   {
    "company": "lam",
-   "title": "[신입/경력] System Program Manager (Fixed-Term)",
+   "title": "Continuous Improvement Expert (Quality Engineering)",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555927652",
-   "posted": "2026-09-01",
+   "url": "https://careers.lamresearch.com/careers/job/1099556538735",
+   "posted": "2026-10-14",
+   "text": "Quality Engineering",
+   "id": "lamcontinuousimprovementexpertqualityengineeringkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Compliance Program Coordinator for Lam Research Manufacturing Korea",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099556294255",
+   "posted": "2026-10-12",
+   "text": "Administration",
+   "id": "lamcomplianceprogramcoordinatorforlamresearchmanufacturingkoreakrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Factory Production Planner LMK",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555422566",
+   "posted": "2026-09-15",
    "text": "Program and Project Management",
-   "id": "lam신입경력systemprogrammanagerfixedtermkrosan043815",
+   "id": "lamfactoryproductionplannerlmkkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Program/Project Manager (Kinaxis Program Manager)",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555439689",
+   "posted": "2026-09-15",
+   "text": "Program and Project Management",
+   "id": "lamprogramprojectmanagerkinaxisprogrammanagerkrosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -595,64 +687,12 @@
   },
   {
    "company": "lam",
-   "title": "Continuous Improvement Expert (Quality Engineering)",
+   "title": "[신입/경력] System Program Manager (Fixed-Term)",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556538735",
-   "posted": "2026-10-14",
-   "text": "Quality Engineering",
-   "id": "lamcontinuousimprovementexpertqualityengineeringkrosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Factory Production Planner LMK",
-   "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555422566",
-   "posted": "2026-09-15",
+   "url": "https://careers.lamresearch.com/careers/job/1099555927652",
+   "posted": "2026-09-01",
    "text": "Program and Project Management",
-   "id": "lamfactoryproductionplannerlmkkrosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Program/Project Manager (Kinaxis Program Manager)",
-   "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555439689",
-   "posted": "2026-09-15",
-   "text": "Program and Project Management",
-   "id": "lamprogramprojectmanagerkinaxisprogrammanagerkrosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Compliance Program Coordinator for Lam Research Manufacturing Korea",
-   "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556294255",
-   "posted": "2026-10-12",
-   "text": "Administration",
-   "id": "lamcomplianceprogramcoordinatorforlamresearchmanufacturingkoreakrosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Field Service Engineer (Sabre)",
-   "location": "KR-Icheon-01 (3203)",
-   "url": "https://careers.lamresearch.com/careers/job/1099550504402",
-   "posted": "2025-11-17",
-   "text": "Field Service Engineering",
-   "id": "lamfieldserviceengineersabrekricheon013203",
+   "id": "lam신입경력systemprogrammanagerfixedtermkrosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -673,129 +713,12 @@
   },
   {
    "company": "lam",
-   "title": "Software Engineer Sys 2",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099552803381",
-   "posted": "2026-04-10",
-   "text": "Software Engineering",
-   "id": "lamsoftwareengineersys2kryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
    "title": "Sr. Mgr, E&C Ops Attorney",
    "location": "KR-Yongin-02 (3821)",
    "url": "https://careers.lamresearch.com/careers/job/1099556379892",
    "posted": "2026-10-19",
    "text": "Legal",
    "id": "lamsrmgrecopsattorneykryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Director, Sales (Deposition_SK hynix account)",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099553620176",
-   "posted": "2026-06-25",
-   "text": "Sales/Account Management",
-   "id": "lamdirectorsalesdepositionskhynixaccountkryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Field Process Engineer(SEC/Selective Etch)",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099554137852",
-   "posted": "2026-07-10",
-   "text": "Field Process Engineering",
-   "id": "lamfieldprocessengineersecselectiveetchkryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Product Support Engineer(DE)",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555667214",
-   "posted": "2026-08-24",
-   "text": "Product Engineering",
-   "id": "lamproductsupportengineerdekryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Indirect Procurement Senior Category Manager LSP and Prof Svcs.",
-   "location": "KR-Yongin-03 (3259)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555953603",
-   "posted": "2026-09-10",
-   "text": "Operations",
-   "id": "lamindirectprocurementseniorcategorymanagerlspandprofsvcskryongin033259",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Financial Analyst 3",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556316755",
-   "posted": "2026-10-08",
-   "text": "Finance/Accounting",
-   "id": "lamfinancialanalyst3kryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "FSE-DataAnalyst",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556396319",
-   "posted": "2026-10-06",
-   "text": "Field Service Engineering",
-   "id": "lamfsedataanalystkryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Korea Real Estate Manager for KTC R&D Center",
-   "location": "KR-Yongin-03 (3259)",
-   "url": "https://careers.lamresearch.com/careers/job/1099552872734",
-   "posted": "2026-10-06",
-   "text": "Program and Project Management",
-   "id": "lamkorearealestatemanagerforktcrdcenterkryongin033259",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Account Manager(SKH Depo)",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555143000",
-   "posted": "2026-08-07",
-   "text": "Sales/Account Management",
-   "id": "lamaccountmanagerskhdepokryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -829,12 +752,142 @@
   },
   {
    "company": "lam",
+   "title": "Account Manager(SKH Depo)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555143000",
+   "posted": "2026-08-07",
+   "text": "Sales/Account Management",
+   "id": "lamaccountmanagerskhdepokryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Korea Real Estate Manager for KTC R&D Center",
+   "location": "KR-Yongin-03 (3259)",
+   "url": "https://careers.lamresearch.com/careers/job/1099552872734",
+   "posted": "2026-10-06",
+   "text": "Program and Project Management",
+   "id": "lamkorearealestatemanagerforktcrdcenterkryongin033259",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Director, Sales (Deposition_SK hynix account)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099553620176",
+   "posted": "2026-06-25",
+   "text": "Sales/Account Management",
+   "id": "lamdirectorsalesdepositionskhynixaccountkryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Field Process Engineer(SEC/Selective Etch)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099554137852",
+   "posted": "2026-07-10",
+   "text": "Field Process Engineering",
+   "id": "lamfieldprocessengineersecselectiveetchkryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
    "title": "[석박사 신입/경력] Etch Process Engineer for KTC R&D Center",
    "location": "KR-Yongin-03 (3259)",
    "url": "https://careers.lamresearch.com/careers/job/1099556382015",
    "posted": "2026-10-15",
    "text": "Process Engineering",
    "id": "lam석박사신입경력etchprocessengineerforktcrdcenterkryongin033259",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Field Service Engineer (Sabre)",
+   "location": "KR-Icheon-01 (3203)",
+   "url": "https://careers.lamresearch.com/careers/job/1099550504402",
+   "posted": "2025-11-17",
+   "text": "Field Service Engineering",
+   "id": "lamfieldserviceengineersabrekricheon013203",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Software Engineer Sys 2",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099552803381",
+   "posted": "2026-04-10",
+   "text": "Software Engineering",
+   "id": "lamsoftwareengineersys2kryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Financial Analyst 3",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099556316755",
+   "posted": "2026-10-08",
+   "text": "Finance/Accounting",
+   "id": "lamfinancialanalyst3kryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "FSE-DataAnalyst",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099556396319",
+   "posted": "2026-10-06",
+   "text": "Field Service Engineering",
+   "id": "lamfsedataanalystkryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Indirect Procurement Senior Category Manager LSP and Prof Svcs.",
+   "location": "KR-Yongin-03 (3259)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555953603",
+   "posted": "2026-09-10",
+   "text": "Operations",
+   "id": "lamindirectprocurementseniorcategorymanagerlspandprofsvcskryongin033259",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Product Support Engineer(DE)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555667214",
+   "posted": "2026-08-24",
+   "text": "Product Engineering",
+   "id": "lamproductsupportengineerdekryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -871,7 +924,7 @@
    "title": "Metrology Algorithm Developer for R&D TCT Korea",
    "location": "Hwaseong-Lucestar,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-LucestarKOR/Metrology-Algorithm-Developer-for-R-D-TCT_R2625810",
-   "posted": "Posted 25 Days Ago",
+   "posted": "Posted 26 Days Ago",
    "text": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Location: Hwaseong-Lucestar,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . 1. Korea expert of Metrology eBeam(SEM) Algorithm development and support group(R&D TCT[Technology and Collaboration Team]) for Algorithm matters 2. Algorithm Development Working cooperation with algorithm development group in PDC & AMIND Algorithm integration in large systems considering HW and SW aspects Engage in customer facing activities to aid algorithms' proliferation at customer sites Extending tool performance with the customer oriented algorithm development for improving data reliability & measurement success, etc. Provide software specifications and production code on time to meet project milestones Close work with the applications, system, physics, software, and qualification groups in order to understand the customers’ requirements and system constraints Develop state of the art algorithms in the fields of Computer Vision, Machine Learning and Deep Learning , etc. Participating in communication chain with customer to clear understand VoC and challenges from a technical perspective to develop in the right direction Performing C&F for CIP and preliminary research for new feature in next generation algo development, and beta testing in customer site 3. Algorithm Support at Customer Site Application support for algorithm-induced challenges, such as measurement error, data reliability, correlation, and matching issues, etc. at customer site Providing the solution on Algorithm issues – Diagnostics(R/C) and troubleshooting Guiding new implemented Algorithm feature and providing training for account Apps Algorithm bug fixing – Support for worldwide reported bug fixing as a member of Algorithm developer Communicate issues and feedback to Metrology/Inspection Algorithm group and get inputs for troubleshooting at customer site Demonstrate excellent communication skills to improve customer satisfaction Requirements: Bachelor's degree, Master’s degree and above Strong theoretical foundation and >3year proven hands-on experience in Computer Vision and Image Processing algorithms Thorough understanding of probability and statistics Strong skills in developing in MATLAB and Python Ability to work independently as well as part of a team Fluent English – verbal and text Team player with excellent communication and collaboration skills Travel – capable for initial 1-2 months travel and later willingness to travel up to 30% Preferred: Theoretical and hands-on experience in detection, segmentation, image enhancement and simulations Theoretical and hands-on experience in Machine Learning Theoretical and hands-on experience in Deep Learning Understanding of imaging systems and physics Development experience in Java and C/C++ Experience in multidisciplinary and matrix organization Experienced with semiconductors organizations Additional Information Time Type: ",
    "id": "amatmetrologyalgorithmdeveloperforrdtctkoreahwaseonglucestar",
    "sources": [
@@ -920,22 +973,10 @@
   },
   {
    "company": "amat",
-   "title": "Regional Employee Relations Specialist – APAC",
-   "location": "Bundang,KOR",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/BundangKOR/Regional-Employee-Relations-Specialist---APAC_R2622467",
-   "posted": "Posted 30+ Days Ago",
-   "id": "amatregionalemployeerelationsspecialistapacbundang",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "amat",
    "title": "Display Supplier Engineer",
    "location": "Pyeongtaek-Mokok,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Pyeongtaek-MokokKOR/Display-Supplier-Engineer_R2625305",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "id": "amatdisplaysupplierengineerpyeongtaekmokok",
    "sources": [
     "회사 채용페이지"
@@ -948,6 +989,7 @@
    "location": "Hwaseong-Lucestar,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-LucestarKOR/FEP-Customer-Support-Technician_R2517531",
    "posted": "Posted 30+ Days Ago",
+   "text": "Who We Are Applied Materials is a global leader in materials engineering solutions used to produce virtually every new chip and advanced display in the world. We design, build and service cutting-edge equipment that helps our customers manufacture display and semiconductor chips – the brains of devices we use every day. As the foundation of the global electronics industry, Applied enables the exciting technologies that literally connect our world – like AI and IoT. If you want to push the boundaries of materials science and engineering to create next generation technology, join us to deliver material innovation that changes the world. What We Offer Location: Hwaseong-Lucestar,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Key Responsibilities Performs standard Tier I procedures including wafer measurement. Performs preventative maintenance and wet cleans independently. Assists senior engineers with corrective maintenance as needed. Disassembles, cleans and rebuilds kits as part of kit management quality. Learns and applies diagnostic techniques and use of documentation and test equipment with assistance from senior engineers. Able to diagnose and resolve basic technical problems. Strives to perform BKM’s. Uses knowledge management systems. Follows all IP guidelines. Has the ability to represent Applied Materials to the customer. Uses good customer service skills at all times while maintaining a professional demeanor. Displays respect for the customer by maintaining a neat and orderly work area. Demonstrates a positive attitude in less than optimal customer situations. Complies with all safety procedures and consistently demonstrates safety as a value. Other Requirements : This is a physically demanding position that often requires extensive walking, standing for extended periods of time, working in tight spaces, bending, squatting, twisting, kneeling, reaching, climbing stairs and ladders, lifting up to 35 lbs., the ability to distinguish between colors, the ability to work in an environment with noise that may be difficult for some individuals with sensitivity to noise, and the use of hand and power tools. Additionally, because this position generally involves working in a clean room, it requires the use of appropriate Personal Protective Equipment such as coveralls, hoods, booties, safety glasses, gloves, respirators, chemical aprons, and face shields. Functional Knowledge Has developed analytical skills and application of scientific methods to perform a variety of activities Business Expertise Has good understanding of how the team integrates with others Leadership Has no supervisory responsibilities Problem Solving Recognizes and solves typical problems that can occur in own work area without supervisory approval; evaluates and selects solutions from established operating procedures and/or scientific methods ​ Impact Impacts the quality of own work Interpersonal Skills Uses communication skills to exchange of information Additional Information Time Type: Full time Employee Type: Assignee / Regular Travel: Yes, 20% of the Time Relocation Eligible: No Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohi",
    "id": "amatfepcustomersupporttechnicianhwaseonglucestar",
    "sources": [
     "회사 채용페이지"
@@ -972,20 +1014,8 @@
    "location": "Pyeongtaek-NF Summit,KOR",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Pyeongtaek-NF-SummitKOR/XMLNAME----Installation-Team-Customer-Engineer---------1--_R2615160",
    "posted": "Posted 30+ Days Ago",
+   "text": "Who We Are Applied Materials is a global leader in materials engineering solutions used to produce virtually every new chip and advanced display in the world. We design, build and service cutting-edge equipment that helps our customers manufacture display and semiconductor chips – the brains of devices we use every day. As the foundation of the global electronics industry, Applied enables the exciting technologies that literally connect our world – like AI and IoT. If you want to push the boundaries of materials science and engineering to create next generation technology, join us to deliver material innovation that changes the world. What We Offer Location: Pyeongtaek-NF Summit,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . As a Field Service Engineer [Customer Engineer] at Applied Materials, you serve as the direct liaison with customers, collaborating closely to install, maintain, and upgrade equipment. You'll use digital analytics for troubleshooting and apply basic diagnostic techniques to assess and address technical issues. Your responsibilities include performing preventative and corrective maintenance on various systems such as electrical, vacuum, mechanical, plasma, hydraulic, and gas systems. Additionally, you'll coordinate and communicate directly with customers to ensure smooth operations and exceptional service. 근무지: 평택 *채용 및 모집 부서에 따라 변동 가능 주요 수행 업무 반도체 장비 설치 및 기술문제 해결과 지원 고객 커뮤니케이션을 통해 시스템 결함 및 에러를 해결 사전 점검을 통한 예방업무 및 설비 부품 유지 관리 장비에 대한 지식과 이해를 바탕으로 장비 가동 진단 및 고객 오퍼레이션 가이드 모집분야 Deposition (CVD, ALD, PVD, Epitaxy) Removal (CMP, ETCH, Pattern Shaping) Analysis (Defect Control, Patterning Control – Inspection, Review and Metrology) 모집부서: Installation Team 반도체 생산에 필요한 공정별 장비의 Installation을 전문적으로 수행합니다. Applied Materials 장비가 필요한 곳에 Installation을 담당하므로 국내외 지역 출장이 많습니다. (Up To 75%) 지원자격 반도체/디스플레이 설비 경력 1년 이상 영어 의사소통 가능자 병역 의무자의 경우 병역필 혹은 면제자로 해외여행에 결격사유가 없는 분 보훈 및 장애 대상자는 관련 법령에 따라 우대 Additional Information Time Type: Full time Employee Type: Assignee / Regular Travel: Relocation Eligible: No Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law.",
    "id": "amat경력installationteamcustomerengineer채용반도체장비엔지니어경력1년이상pyeongtaeknfsummit",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "amat",
-   "title": "Application Engineer (ETCH)",
-   "location": "Hwaseong-Castle,KOR",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Hwaseong-CastleKOR/Application-Engineer--ETCH-_R2620421",
-   "posted": "Posted 30+ Days Ago",
-   "text": "Who We Are Applied Materials is a global leader in materials engineering solutions used to produce virtually every new chip and advanced display in the world. We design, build and service cutting-edge equipment that helps our customers manufacture display and semiconductor chips – the brains of devices we use every day. As the foundation of the global electronics industry, Applied enables the exciting technologies that literally connect our world – like AI and IoT. If you want to push the boundaries of materials science and engineering to create next generation technology, join us to deliver material innovation that changes the world. What We Offer Location: Hwaseong-Castle,KOR You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . Key Responsibilities : 1. At least +7 years of semiconductor Etch process and hardware expert with hands-on lab/fab experience and knowledge of state-of-the-art analytics applications. 2. Engage on service product development including NPI alpha in lab and optimization at customer sites. 3. Deploy New service products to solve customer HVPs in troubleshoot issues in fabs and validate value in the field. 4. Lead and support projects to deliver to KPIs for success at customer site. 5. Communicate clearly and timely to both internal and external customers on progress vs plan, results, next steps, and help needed. 6. Document BKMs and procedures to help develop training material and train the trainer. 7. Direct experience of algorithm writing (e.g., R, Python) is a plus. 8. Travel to international locations at ~25%. 9. Demonstrates conceptual and practical expertise in own discipline and basic knowledge of related disciplines. Additional Information Time Type: Full time Employee Type: Assignee / Regular Travel: Yes, 25% of the Time Relocation Eligible: No Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law.",
-   "id": "amatapplicationengineeretchhwaseongcastle",
    "sources": [
     "회사 채용페이지"
    ],
@@ -1015,7 +1045,7 @@
   },
   "lam": {
    "ok": true,
-   "count": 57,
+   "count": 59,
    "msg": ""
   },
   "amat": {
