@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19T23:46:23.353215+00:00",
+ "updated": "2026-12-21T00:16:58.011986+00:00",
  "items": {
   "tel": [
+   {
+    "title": "소프트뱅크 10% 급락…삼성·SK하이닉스 7%대 AI 매도",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wMDMwSW5IZHBvQTkyNTl1TkQ2S1ZybUFqeHpLc01FRW5NSDYxbmpVMDBiUUVLVV9BZFZhOVhWaGw0THJibnVQcU8yM0VybllTVGEtWjlOM1BOV1JPaHE3a0NmVk1VSGIwTW0zRDk5dnVkdw?oc=5",
+    "source": "BeInCrypto",
+    "date": "2026-12-18T15:00:00+09:00"
+   },
    {
     "title": "일본은행, 기준금리 0.25%p 인상...일본증시는 '장중 활짝'",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9McWYyS1ZrX1hoY0o3NUVUZmNxSnNOQXpYU2J5bjczbmpoR1FaWkRxNjFjaVN6RUhxWTNwZjBGN2d0X184N0t6N3RWajhiOExDM0lSeGtaV3ZLcC1qc3VreDdZT2pZZDlBVkdTbjYyOHbSAXNBVV95cUxORGZsR2Vtc2F4RVNEWEg2T1U2NjVjUl91TWRYTjFxTnd3c1NPU2Y1dEFxRW4yeFJiNVNoemp5cVdscTdjT1JpRm5mVHFqQVNhOEl1eUhDbVdGTWVFZThMdFM3YmZEOUJFaGJiZkd6Z1V3Sl80?oc=5",
     "source": "초이스경제",
     "date": "2026-12-18T14:04:58+09:00"
-   },
-   {
-    "title": "소프트뱅크 10% 급락…삼성·SK하이닉스 7%대 AI 매도",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wMDMwSW5IZHBvQTkyNTl1TkQ2S1ZybUFqeHpLc01FRW5NSDYxbmpVMDBiUUVLVV9BZFZhOVhWaGw0THJibnVQcU8yM0VybllTVGEtWjlOM1BOV1JPaHE3a0NmVk1VSGIwTW0zRDk5dnVkdw?oc=5",
-    "source": "BeInCrypto",
-    "date": "2026-12-18T12:02:00+09:00"
    },
    {
     "title": "도쿄증시 3대 지수 일제히 상승…닛케이 6만선 근접",
@@ -53,16 +53,16 @@
   ],
   "asml": [
    {
+    "title": "마이크론, ASML에 선급금까지…삼전닉스 EUV 확보전",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMTlkWEpqVWdGZjhoVWFIS3NwLVEyRDlJVDdOcWZKc0IxSEJNRmVkeXdtbW8yNWRsY0ZGMHBBRnIxc3B6RHUzWXY0VXp1eXVqeWg2VkMzeG0tM3F0MVROSw?oc=5",
+    "source": "메트로신문",
+    "date": "2026-12-20T15:57:54+09:00"
+   },
+   {
     "title": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWhmTXJGSnhSYmFQTGY1UmhSMXJZWVVWblVVTWdJcXNZOHNLODFDbUdoQjV1RmJJS2JVNTdNUXZCNXp1VTY3SExTQjlxcExueUFqNzJ6NHktdXJVSWRrQUktRU9yOFd1SUxKbGMwSEMwSDJ3cmxjaVdkSEZhdnE2QjNFZ2x1QTNEXzhvN3lpTmlkOERxbXdleEQ4VWUtaXFVWlhISlRVZXVyU2xXcDRiQUthT01UaENLZndCRmw1WVpUal94bUVvR0dhUm80YkRu?oc=5",
     "source": "TIKR.com",
     "date": "2026-12-19T21:35:09+09:00"
-   },
-   {
-    "title": "[빅테크칼럼] 거울 하나에 수개월, 특허 2000건…유럽이 자이스·ASML을 지키려는 이유",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01em8zUGpRSDh0aGRsdDZSWXhYNVhqcFlsMUVyaW43WXhyWFRtSG9qMDZXOFhkQmoxOTRlQ2ZyWlBKcEd3TUc2Wl8tMkU2TS1kaktBb2t3RVNpZi1UckozNg?oc=5",
-    "source": "뉴스스페이스",
-    "date": "2026-12-19T21:15:01+09:00"
    },
    {
     "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
@@ -103,6 +103,36 @@
   ],
   "lam": [
    {
+    "title": "코트라, 내년 수출바우처 949억원 지원…원전·반도체·조선 해외 공급망 진출 확대",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUnMyS1ZQZGZ4Qy02a1FkQ1drUVdtZXE1WGZvMWZMektKamFRZEI2UEdNaWFzdDNLZUZaN3Z2LVp1S09qckl4d3R5LV9ibmtfbjdqeWJQdlF0a0VkM2luQ1VLbXpzRzFzNmp5Y2pib20tUQ?oc=5",
+    "source": "웹이코노미",
+    "date": "2026-12-21T05:06:44+09:00"
+   },
+   {
+    "title": "Micron’s Capex Trim Is Bad News for Lam Research. Here’s the Number That Matters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFVkSTUySy1fMktUcWVBTXFwSlRWRFhiZllpRXNMVDhNRDMzQ0ZSMG5aTExTUnhlbmxPSGcxb1RaTVFJcGczYWprRXBoajhRVWFVLW95T1dYRW9sSFEya29SeVpUdk1va2FxbUNTdXR4WlN3RVBneXZ2R1hkc3pkTm5QR3JST3lfWjZzaXRmTEp0RW1hamFjWUJkX2lpU0lMLWtYaE9Uejdtdw?oc=5",
+    "source": "TIKR.com",
+    "date": "2026-12-21T04:52:30+09:00"
+   },
+   {
+    "title": "코트라, 램리서치와 '국내 반도체 기업 글로벌 공급망 편입 기술 협력' 맞손",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBib25JODdrM0xGZXY0VmhhVTlhSEpqWFo1MnAyVmV0WlZ2REVQVW1EN2hRZ2k4dUZTWmZtNUhraEcxWHFZVUdobGszcE5pUjdib21HT2pWT3FTdjhVeGFwYkNJdnpjTnk1blE?oc=5",
+    "source": "컨슈머타임스",
+    "date": "2026-12-20T23:18:26+09:00"
+   },
+   {
+    "title": "새로운 칩 파브 투자 확대가 램 리서치 주식의 투자 매력도를 바꾸고 있는가?",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE45M2pGcHk5R2FOdU9VRnpweklQcW0wS0NTUjR4WU1wYnFkeF82NFYtdmJENUNJclBTb2RGcmFKN3dmX0dCSmtXaGJrUk5JVWJndHYwSHNKRy1RUllxVzVqb3JZYUFHaUdBbjJTeHp6aDJwRlVQWllVSWxfenByQkVpSElfdWJCM1N1ODV6b1ZSeDhyWDMtSWRLSHPSAaIBQVVfeXFMUExWcnNUSGxUdGk5NnlxS1Ywdm4zRko2UGRNQVdCX2VYRW1Ja19RdzM1NjFxdlEwSnhUOERRVlVJd1NGdnNneV9mMnpZOTJQTHcwZ1JNX0hxTklEVXQ3Z0dWQUdieW05ank4Ymd2MktDMm5KbF9FeHJaQVVOcGxKWEp3S09GNUl2eTg3ckVDOVd0VFFrb2pTbmpsVjUtMVo5ZlJn?oc=5",
+    "source": "Simply Wall St",
+    "date": "2026-12-20T16:18:14+09:00"
+   },
+   {
+    "title": "삼성전자 텍사스 투자 확대에 월가가 주목한 장비주 4곳",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeW5JR0RTZFNOWUZXOXFjM0ZGSHR3SzJKNDN6M0x0ekVXczlrSGs3NlN3dzZENHE4dDNDUUFlSWtDM2RPLWtGZmVmczVqeUkweGZCWE1FanIzZUJNUmg4VkN1MUFuRzgzWFB6NWpQZ3QtVER4cnlra2hsLXB5UUk4YXJR?oc=5",
+    "source": "글로벌이코노믹",
+    "date": "2026-12-20T04:00:00+09:00"
+   },
+   {
     "title": "램리서치, 급등 뒤 숨 고르기…197달러선에서 마감",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MQUZwYk9vQjhRYnQwcVBmeWdCNVhwajN4WXktb2RJcmJhSnF1OU1JakJaVnhjbUxLWFRieHUwM1VFZDJCZG1qYjc0RU11MW1VUXVtYUlOSE9tUXF3azdpYmFQY3k2RUk?oc=5",
     "source": "제민일보",
@@ -119,39 +149,21 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKYldFZ09weGMydTZxTTNfNGZtZGV4QmtVRUpOazhEeVFmRURpUlFyYlQ5UE9aLThBVFBfQjluUVpqMWpDQVF6TVJ6SklVSkFlOWMwSHQ5UlpVa0lmdHhNT2IxZ1M2WGcyblFIbjBkdWlaYUhObVZRb3RB?oc=5",
     "source": "로이슈",
     "date": "2026-12-18T20:08:28+09:00"
-   },
-   {
-    "title": "'유니콘 펀드' 잇고 공급망 연다 … 코트라·램리서치, 반도체 소부장 협력",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fRXhnRHpEY0lEZHIxYU41d3Nub0lxbExTcEpZYUx6dDhyZkE1NXpNM1FpTkttVk8ybDRLdkdTSEo4Wk1sMzhUMi15ZzFJNWw3RWloTUtGMzZBVlVLRWJkNmpkYm0tTHVsY0toMkpfT3JKN0NxZ0VUZG5MUdIBgAFBVV95cUxNTUJhNnBkdk5vUEZfRDZ6Yi11ZksxSUN1TDZHZ3QtVzdHbXZJOEJVSkRkUHdTT0xKaEhPQ2VWVTQyTjNwb0dPdTc2cVBBY2pLdUtFbnJvNkpOaGRPaUFNMlJ4QzMwcjRNa3EyUWIxdFcxTl8tNXhDY09nVV94NU5vNg?oc=5",
-    "source": "뉴데일리 경제",
-    "date": "2026-12-18T17:30:33+09:00"
-   },
-   {
-    "title": "코트라·램리서치 맞손…K반도체 소부장 글로벌 진출 지원",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84Ri1sTTZVSGE4Z3g5MmJmX3BNOFhINmhCUW02dDhPN3M1WTNIU1RyNUNjVDBHb0RTWnZKLXdwQUlLN2tuT3lacHRwbkhwYmt2QmNEYzB6S0RNRF9sVzRrUl90cnFWLXdGLWdUXzlwZ3pQZ9IBckFVX3lxTE84Ri1sTTZVSGE4Z3g5MmJmX3BNOFhINmhCUW02dDhPN3M1WTNIU1RyNUNjVDBHb0RTWnZKLXdwQUlLN2tuT3lacHRwbkhwYmt2QmNEYzB6S0RNRF9sVzRrUl90cnFWLXdGLWdUXzlwZ3pQZw?oc=5",
-    "source": "메가경제",
-    "date": "2026-12-18T14:53:05+09:00"
-   },
-   {
-    "title": "코트라, 페루 조선 협력·반도체 공급망 지원 ‘투트랙’ 강화",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EeFEwMHl5LWpHY3BlMTRUeDgxMW51NHpGR2YtMmF5c0JIdU1rU1NDTmc4WTFDcE92UjBfcG1hYWlZOXhvNFJ0dm04YmEzS1ZUT2RaYjdWVDZXOGxTTmlKekNZVXpnQjg3Mm5yZHV3?oc=5",
-    "source": "S저널",
-    "date": "2026-12-18T13:52:28+09:00"
-   },
-   {
-    "title": "코트라, 램리서치와 반도체 소부장 기업 글로벌 공급망 진입 지원",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00WEZfVzB3VWZzcnZYM3Focm02YzY4dmJsLThxYm1oWTUzTGpBNUFHaThJcEpWNkxQRlZTWW5IeEZ4ZERJTDRmSWZGelhhUQ?oc=5",
-    "source": "전자신문",
-    "date": "2026-12-18T13:36:23+09:00"
-   },
-   {
-    "title": "코트라, 램리서치와 맞손…K반도체 소부장 해외 진출 지원",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUFLWm1TejNlajBmdkhSaG5QMnJyRGFFcjI2eTBTTHg2blIwX2pPWVB3Q0VWOWlrRVlDeDZrREZwVk5Obk9oaE5mYmxHNmJpbDk2bEVzMFhBOHphcW84SXUyZXNKbXQ1cEp5MFFFTXRkNHFyOHBGZTVUMDE0WDg3bA?oc=5",
-    "source": "이데일리",
-    "date": "2026-12-18T13:19:28+09:00"
    }
   ],
   "amat": [
+   {
+    "title": "어플라이드 머티어리얼즈 반도체 공정 기술 및 제조 장비 분야 협업 R&D 거점 'EPIC 센터'",
+    "link": "https://news.google.com/rss/articles/CBMipAdBVV95cUxPdlUtSVpjeGcxZnFpVlhUckNSMHhBOHk2bDVwenNXNlg0QTFRemJZbzI0dkpQMkVTT1RNckoyWDdoUm9Sc2pGNEFUUEJjeG9HZHRHLXl2TjFwUWc5ZjI4OEJrenVybktKdnNfcWRUQ1hrUXctMHl5ckQ5Q2ppSDI4ZXpIQnBUcWN2MTFMQjMtenNfLWU0RmdWUFZ0TllIODduNUZtbENaTW5MbjlVZGhvenhuTml2VlJRb3RxeVdWSERHS3F1SURrT3pqZ0hkbHFhdlpMbjJTMUN6TlJwWERfOGNhTWlaNUUwcXRFaUZua1o4Q0ZLT1RKSVNyX3ZrajZaVVJYaF84NmlwZk50Q18xR0o4MmtVcVcyc1N2LXBEOHd6RVRYdEVKYjhpOHBpbGxaZzZJR2R0QVNVbDA1MDNjVGtKWE1kSEFIVkhqdjZvQ3FmMkgzaHJUTmNVNDk5R2FzM3NuWFFZbjBTYU1OaEt6R1YtbmVVTHo0Y2Q4blg3cnRtTFdUTUt5ekxnTDVENEVCQzNpdUdyNVRGUTRFZ3ZSTGlXYkp3eWxJc2VQNnhiRUszYU9laG1TaG5tQnFRT29KTjhiUGJxVFZVNkV2Yk81ZDRrZk1hOThDQ1N4NXBraFk4bllIN0JlNnVQb3JIVlJYVmxiZzBneWxzVl9vc3kzLW04b1RBTWJqU0FROUhzZjMwWDFjX3o0N3VrWHhUTkFlNlJYVTZGX2JaN0JGYnZiV2g1UUpJbHB3aDFwci1vVTNZS2pnNkdURW9kSUJ4dWptZXY1d2ZfUkNxN1BKSWY4NkhoMmdhejktRk5YVEtZbFFFWlhaYlJTMENtMVVIVUUwR3cyNGltMFlYNHk4MXRQeHdOSHRRZXlMX3JpR3NLZGFJOE5sYTNqanRjUnlIV0ctb1RBajZDYm8tczczWm5IcWRfN1l6RlhLdlVpU2NvSWZLUlozamhTY05BMHhwLVpESkdjVFRWYTMwUFpEUHJESkJLM0tZY0FsX3ZxZUJXVHhIUGNnYVdvZUNtd0ZmQVFXTWREUXZFS1F0SWlULW0tSnpUSG5aZDNXM0lrc3BlTGlPVTdZZU1SSVZUQTdsd1ktcWJaVG5iS2NsSDFCenhjTzlQWnhKdGF4RTFkamhjaHA0TUY4Y1l3cGlmVFFjQmJMYXhhajI4Y01xZU1NUmVyd0tVazZNZ0FhLTdGRHgwXzlwQmhRLU1VRmRyOFQ5dmRYZ1hmQw?oc=5",
+    "source": "전자신문",
+    "date": "2026-12-21T07:04:22+09:00"
+   },
+   {
+    "title": "어플라이드 머티어리얼즈가 2월 1일부터 3일까지 서울 강남구 코엑스에서 열리는 세미콘 코리아 2023에 참가한다.",
+    "link": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxQUXJhUmVQcGl1a0Q1akdRR3JsTTB5dnhfM0I1bEEyOHg1UmFZNUhfWHJQM2tPTzEyMWE4UExXc205WWhldXR3cVg5cFZZdVg0eGoyNXE5a0VHb2ViQ0lQOHJDWGJvUVJRVXBqMW1UelRkMjd4S1NnNzdCUXpMR1ZkWlVLOEJqSFlrV2xJTk1FZW1LazlQa3Y1LW5vN0hRRGdlMzY1M0NFTV9qeXJ2RTZfWFpXeXBkUWtJc0d0U3ZzXzh3dnNPYWNuaXl4bC1JWFhic1ZjWjlxLW9pSVJlVUtlWEQzNEdkLTJyNW52bFhDU25UY3FJbGdtMWxWMFhlaURoOVBEMjJqWVozcmtIZWRJQnpCZGZJczY5ampFWXVnZjdueEJyV3hjMS14cDBJOGN0WXNDbFFWNnAyTDFPUGpOd2pDdUdfWDZiS01Xd3lsY243bnJ2WGRSVnh0ODduM25qSVNORlZsN2t6YThMcm90SS1kaVR0dXQwSy1GQTdBd3ItUDBtQ1ZwT0ZyTEtrZzRURlE0b202cEcxaC1VWkZLMktIMFFwMVF1S184SjVnUVJMNjlaSVNLS25hTmo0eU03TWExSzdWSUJrY3Rsak5JQ29DUUFPMGdjTVdIcEtfQWtXbldjX29wbFlNdWN3M3ZOSU5MZ1p5OUxxajI5UWlieG1DUFlhSlpGX2hMcTZZRlBJb1hGOVRMaUxiOGZDa1kzdTBxaHdXMVhlcm9iMFdkbkh2WnZSb2ZLbmxLa1NqdS1uZ0lyMHg3S0tybWRiMmlRNjdxWk1zRmF6dmo2YXR5ZXAtdjNCUE5EZ3F3QWpPQ0gtbE42MXRGSC0tMWh3TGMwZkk3MldKdFVfZUxsUFE0UFhtU2JTQXZJcG0tQVpnRTg3bGppb3IySk5YcUU1ME8teVM2TXVSUHhSYU1ySDVKaTJBT2FoV3dSdi0wVUdCeEpGUVV2UmxyaUlXOHdfdDlSeHRsRmR0U1dMTkQ1RWNYLWcycm9pYUVXZmlLNWg1VUJEaUxvMU5FWWxCVUlteHJ3MU5LOHpsN1hacHZQYVVrVHM2ajEtYzNENzhtR01FQ3lvSGx6OE00a2w4VDQtcnJyX3dmbGlOcUxOZ3FaM1VqbE9xSHJCLXhId1hUMk0tRjFRM09sejZrdVRIOGg3Wm5kNTc2Umpodm9wNzdGOFdOMXduTkVYRWxadzJ1UlRINlhnLVVfejFkaDVXQXpucXpkVHdnVEFzdXViVDRrQzFacE96c2ZvR1p6MmZfR1V6bmR6NXBZZHkxaEVBT2JRbmxsRHlTOTBsV2Fob19lQW9YcGRUM2F0U3dCSHFZ?oc=5",
+    "source": "전자신문",
+    "date": "2026-12-21T03:11:41+09:00"
+   },
    {
     "title": "어플라이드 머티어리얼즈, 장비주 강세 속 328달러선 마감",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IdGpHNjN0TVhBV3M1ZS1Oc0ZmeTlYaFNBZm1tZXh4Z0szMER2U3lKMTNrVXhYX3JQOVY4TDRuLXRSeUVIcFBuSVdQbGJjMWlRSnFPejRsTnd3STZUR28yNFFKWF9JbTg?oc=5",
@@ -177,12 +189,6 @@
     "date": "2026-12-17T06:42:00+09:00"
    },
    {
-    "title": "어플라이드 머티어리얼즈 주가, 급등한 이유는?",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Xc1Atcnk0eGVBQXVyaVVWcncyY0oxX3hMc09SaFRJbWRqRjUzZjdUaUkyN09tQ3VPZkRDV1hyaURfWHNlbmpsWEdERXplQm5wZzJjMDhKaXIyRTE4aGQ4dE1VUEZ6NVRRLUlVZnpWZC1XVkI4RVFn?oc=5",
-    "source": "Investing.com 한국어",
-    "date": "2026-12-16T23:53:00+09:00"
-   },
-   {
     "title": "인텔, 엔비디아의 50 억 달러 공동 투자 계획에 뛰어 들다; AMD, TSMC 하락",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GWmgzeHdTcVE3bWQyd2VhdWpFMXMyeHVXcEtpUUJmSmlyalRRanBlVkZCcF9Ja1BfU09paENpd3NXQ3l6VVB2cWdSUWFCS1c1c3pET2JVVi12VjE0RFMxMFJDR3JybTllTlNIbmRTNEVoRHplblFB?oc=5",
     "source": "TradingView",
@@ -193,20 +199,26 @@
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHNDMzcDFYU281RWt4ZHg0eHFfM3pzSllVOGE4ZnlxMHFRbUJZX3h0ODdrb1YwQWhqdWFuMzd5eVZScUtMVFFPY2lLeGtabDJpV1BYLVFYUGlpOEF1OW90VmtIZkMtVWUxLXg0bXRB?oc=5",
     "source": "투데이에너지",
     "date": "2026-12-16T08:17:26+09:00"
-   },
-   {
-    "title": "코트라, 어플라이드 벤처스와 K딥테크 기업 투자유치 지원",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhVTN3dVhCdEJ0UmVEWUhRcXNSY3pEampuTEhobENQMDlIMUowZmUwbWg4c1c2YUJ1dDFGalNobXZBRUxqUFBRRHlNYVZEUG1QMGJleFd3?oc=5",
-    "source": "헤럴드경제",
-    "date": "2026-12-16T06:52:57+09:00"
    }
   ],
   "adv": [
+   {
+    "title": "日 증시, 美 증시 급등에 힘입어 1%대 상승…닛케이, 6만선 회복",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1waTU2NmxPMXVTNG04NkFyNGxTOTRBR3c4V21zODlpWFJjWV9UemFYdERXNWNSRGJ6Rk1sdU5PaTB3MUx1bTRCUlJabHVJTUJSamJBREg2bFRiM2pLdkxQNHdVUExlZzdSdmJwc2kycGNrdw?oc=5",
+    "source": "KB Think",
+    "date": "2026-12-18T09:33:59+09:00"
+   },
    {
     "title": "[일본 증시] 닛케이, 0.28% 하락...장중 1300엔 급락 후 낙폭 축소",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11X09YVDNGWFExVlk0emRidDEtLXlxRW0tbDdudUx2OW1meENrZWY5VEs5NV9jNWNDTWdwcmVqUFNtMExkUnpEdXlVUnZvblQ5YWdzUEpZS1ZzekpP?oc=5",
     "source": "뉴스핌",
     "date": "2026-12-16T16:21:00+09:00"
+   },
+   {
+    "title": "日 증시, 美 증시 약세 영향에 장 초반부터 약 2% 하락",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZeUcxOU02dTRuaElHME1UcVVvdGtZSjdVMWZzU0Z5d1ZIRHhCTm1GQlhiWXJDTUUtU1Y3cDA1UFdTQkNxTE1tUmhjV21HdXNSTmh6ZjFnVEdraklDUk1Fdzc0SkJJYkt1NThSbF85LVJIUQ?oc=5",
+    "source": "KB Think",
+    "date": "2026-12-16T09:28:39+09:00"
    },
    {
     "title": "[일본 증시] 닛케이 1.94% 반등...AI·반도체에 저가 매수세",
@@ -215,16 +227,28 @@
     "date": "2026-12-14T16:21:00+09:00"
    },
    {
-    "title": "日 닛케이, 美 기술주 훈풍·유가 하락에 2%대 상승 |",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHNnZnXzJyR0xuSXdhdWNETW80d3ZmdVFlQVVfbjZ6alFWdWtmZDlfQV9TWTBZT2JfS3RpX3MwMXBxXzJPeFlqVHl5V2RHMGFKMXlTbXJjbVN6Z2xsd2pOeUJEY2dwR0RNLTNmdHFGMHY4NXpt?oc=5",
-    "source": "연합인포맥스",
-    "date": "2026-12-14T11:27:37+09:00"
+    "title": "[도쿄증시-마감] 닛케이, AI·반도체주 강세에 2% 가까이 상승",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KcGIzQTlmSWlGUjB1czFSVVEzVFhYUVZSQ21YMGJ3YjdBalVoZWhuTXZpdFd0eERobjVvZlZkSzFDVGp3SUs0TEtEV21XdnY4dDhUNmhWX1lPU0ptOVVHblk0NzlNdHE4WFlsbm1YM1gxQQ?oc=5",
+    "source": "KB Think",
+    "date": "2026-12-14T15:48:33+09:00"
+   },
+   {
+    "title": "日 닛케이, 美 기술주 훈풍·유가 하락에 2%대 상승",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZcUhqZHB3OWFXcFNnMHBmS0xuZEdJLVFCclUwSFdfT0I0UDMwQkJ5Sng2cWprSmVPeGRnWHpfanJBSXZ0WTNHcTJVYm5weVRpTWNIZ2hQRl82U3NtVjY3RUhpdDFTSVVjT2NVb2gwQTB4UQ?oc=5",
+    "source": "KB Think",
+    "date": "2026-12-14T09:23:54+09:00"
    },
    {
     "title": "연준과 싸우지 말라 [12/11 G프터눈]｜Global Money Club",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MNERwNUU4cTY2NDFjNjhWclZ5cGhzcWVVanpVYmFpTFpyZ1drbkRJRjFsZ0h3T0J5VXhROWs5NU1RRXdhVzFtSFVpdUxqdGM1OFktQXU4dGgwRkk?oc=5",
     "source": "중앙일보",
     "date": "2026-12-11T17:00:00+09:00"
+   },
+   {
+    "title": "[도쿄증시-마감] 미국발 AI 투자 불안에 닛케이 4% 가까이 급락",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvdlM5Vk5yUWRTVm1BVmM0ZUozSGs5TFYxWVppOGhUY0JpOHh1WEtFSjBlbFFFZlIyR09MREg0aGY2QXJiMEdieTdfUE90WDZOWi1LSjBQRVdXQlJiYVNXTWJmenVTZ1RMd21XYjFoUFdUZw?oc=5",
+    "source": "KB Think",
+    "date": "2026-12-11T16:00:33+09:00"
    }
   ]
  }
