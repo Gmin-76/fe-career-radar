@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-23T01:07:44.519255+00:00",
+ "updated": "2026-12-24T01:14:30.488216+00:00",
  "jobs": [
+  {
+   "company": "lam",
+   "title": "[화성] 물류/자재관리 사원",
+   "location": "KR-Hwaseong-04 (3816)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557663310",
+   "posted": "2026-12-11",
+   "text": "Technician",
+   "id": "lam화성물류자재관리사원krhwaseong043816",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "company": "lam",
+   "title": "Program/Project Manager 3",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557790469",
+   "posted": "2026-12-23",
+   "text": "Administration",
+   "id": "lamprogramprojectmanager3krosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "company": "lam",
+   "title": "Facilities Engineer 2",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557692819",
+   "posted": "2026-12-23",
+   "text": "Environmental Health and Safety / Facilities",
+   "id": "lamfacilitiesengineer2krosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "company": "lam",
+   "title": "Factory Production Planner LMK",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555422566",
+   "posted": "2026-09-15",
+   "text": "Program and Project Management",
+   "id": "lamfactoryproductionplannerlmkkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "company": "lam",
+   "title": "Sr. Dir, Field Process",
+   "location": "KR-Icheon-02 (3213)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557194543",
+   "posted": "2026-12-23",
+   "text": "Field Process Engineering",
+   "id": "lamsrdirfieldprocesskricheon023213",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "company": "lam",
+   "title": "Process Engineer for KTC R&D Center",
+   "location": "KR-Yongin-03 (3259)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557484968",
+   "posted": "2026-12-23",
+   "text": "Process Engineering",
+   "id": "lamprocessengineerforktcrdcenterkryongin033259",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-24"
+  },
   {
    "company": "lam",
    "title": "Dir, Engineering for KTC R&D Center",
@@ -119,12 +197,12 @@
   },
   {
    "company": "lam",
-   "title": "Compliance Program Coordinator for Lam Research Manufacturing Korea",
+   "title": "Dir, Controller",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556294255",
-   "posted": "2026-10-12",
-   "text": "Administration",
-   "id": "lamcomplianceprogramcoordinatorforlamresearchmanufacturingkoreakrosan043815",
+   "url": "https://careers.lamresearch.com/careers/job/1099556828095",
+   "posted": "2026-11-09",
+   "text": "Finance/Accounting",
+   "id": "lamdircontrollerkrosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -132,12 +210,12 @@
   },
   {
    "company": "lam",
-   "title": "Dir, Controller",
+   "title": "Compliance Program Coordinator for Lam Research Manufacturing Korea",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556828095",
-   "posted": "2026-11-09",
-   "text": "Finance/Accounting",
-   "id": "lamdircontrollerkrosan043815",
+   "url": "https://careers.lamresearch.com/careers/job/1099556294255",
+   "posted": "2026-10-12",
+   "text": "Administration",
+   "id": "lamcomplianceprogramcoordinatorforlamresearchmanufacturingkoreakrosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -197,51 +275,12 @@
   },
   {
    "company": "lam",
-   "title": "[화성] 물류/자재관리 사원 (신입, 지게차 우대)",
-   "location": "KR-Hwaseong-04 (3816)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557663310",
-   "posted": "2026-12-11",
-   "text": "Technician",
-   "id": "lam화성물류자재관리사원신입지게차우대krhwaseong043816",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "company": "lam",
-   "title": "Field Process Engineer 4",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099554137852",
-   "posted": "2026-07-10",
-   "text": "Field Process Engineering",
-   "id": "lamfieldprocessengineer4kryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "company": "lam",
    "title": "Barista (LRK Only)",
    "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557207167",
+   "url": "https://careers.lamresearch.com/careers/job/1099553881248",
    "posted": "2026-12-11",
-   "text": "Environmental Health and Safety/Facilities",
+   "text": "Administration",
    "id": "lambaristalrkonlykryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "company": "lam",
-   "title": "Foreign Trade Analyst (보세사)",
-   "location": "KR-Songsan-04 (3836)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557340592",
-   "posted": "2026-12-08",
-   "text": "Operations",
-   "id": "lamforeigntradeanalyst보세사krsongsan043836",
    "sources": [
     "회사 채용페이지"
    ],
@@ -262,6 +301,32 @@
   },
   {
    "company": "lam",
+   "title": "Field Process Engineer 4",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099554137852",
+   "posted": "2026-07-10",
+   "text": "Field Process Engineering",
+   "id": "lamfieldprocessengineer4kryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "company": "lam",
+   "title": "Foreign Trade Analyst (보세사)",
+   "location": "KR-Songsan-04 (3836)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557340592",
+   "posted": "2026-12-08",
+   "text": "Operations",
+   "id": "lamforeigntradeanalyst보세사krsongsan043836",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "company": "lam",
    "title": "Production Planner/Master Scheduler 1 (Fixed Term)",
    "location": "KR-Osan-04 (3815)",
    "url": "https://careers.lamresearch.com/careers/job/1099557578700",
@@ -275,12 +340,12 @@
   },
   {
    "company": "lam",
-   "title": "Customer Service Representative(Fixed Term)",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557525732",
-   "posted": "2026-12-07",
-   "text": "Customer Support",
-   "id": "lamcustomerservicerepresentativefixedtermkryongin023821",
+   "title": "[신입/경력] Deposition Laboratory Service Engineer for KTC R&D Center",
+   "location": "KR-Yongin-03 (3259)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557376985",
+   "posted": "2026-12-03",
+   "text": "Engineering/Technology",
+   "id": "lam신입경력depositionlaboratoryserviceengineerforktcrdcenterkryongin033259",
    "sources": [
     "회사 채용페이지"
    ],
@@ -288,12 +353,12 @@
   },
   {
    "company": "lam",
-   "title": "[신입/경력] Deposition Laboratory Service Engineer for KTC R&D Center",
-   "location": "KR-Yongin-03 (3259)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557376985",
-   "posted": "2026-12-03",
-   "text": "Engineering/Technology",
-   "id": "lam신입경력depositionlaboratoryserviceengineerforktcrdcenterkryongin033259",
+   "title": "Customer Service Representative(Fixed Term)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099557525732",
+   "posted": "2026-12-07",
+   "text": "Customer Support",
+   "id": "lamcustomerservicerepresentativefixedtermkryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -325,12 +390,12 @@
   },
   {
    "company": "lam",
-   "title": "Sr. Manager, Lam Capital & Corporate Development in Korea",
+   "title": "Business Operations Specialist",
    "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557338870",
-   "posted": "2026-12-06",
-   "text": "Business Development",
-   "id": "lamsrmanagerlamcapitalcorporatedevelopmentinkoreakryongin023821",
+   "url": "https://careers.lamresearch.com/careers/job/1099557389472",
+   "posted": "2026-12-07",
+   "text": "Business Operations",
+   "id": "lambusinessoperationsspecialistkryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -338,12 +403,12 @@
   },
   {
    "company": "lam",
-   "title": "Business Operations Specialist",
+   "title": "Sr. Manager, Lam Capital & Corporate Development in Korea",
    "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099557389472",
-   "posted": "2026-12-07",
-   "text": "Business Operations",
-   "id": "lambusinessoperationsspecialistkryongin023821",
+   "url": "https://careers.lamresearch.com/careers/job/1099557338870",
+   "posted": "2026-12-06",
+   "text": "Business Development",
+   "id": "lamsrmanagerlamcapitalcorporatedevelopmentinkoreakryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -710,38 +775,25 @@
   },
   {
    "company": "lam",
+   "title": "SET Factory Support Engineer (Supplier Quality Management)",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555428687",
+   "posted": "2026-08-21",
+   "text": "Quality Engineering",
+   "id": "lamsetfactorysupportengineersupplierqualitymanagementkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
    "title": "Supplier/Vendor QA Engineer 3",
    "location": "KR-Osan-04 (3815)",
    "url": "https://careers.lamresearch.com/careers/job/1099556023920",
    "posted": "2026-09-15",
    "text": "Supply Chain",
    "id": "lamsuppliervendorqaengineer3krosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Continuous Improvement Expert (Quality Engineering)",
-   "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556538735",
-   "posted": "2026-10-14",
-   "text": "Quality Engineering",
-   "id": "lamcontinuousimprovementexpertqualityengineeringkrosan043815",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Program/Project Manager (Kinaxis Program Manager)",
-   "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555439689",
-   "posted": "2026-09-15",
-   "text": "Program and Project Management",
-   "id": "lamprogramprojectmanagerkinaxisprogrammanagerkrosan043815",
    "sources": [
     "회사 채용페이지"
    ],
@@ -775,12 +827,77 @@
   },
   {
    "company": "lam",
-   "title": "SET Factory Support Engineer (Supplier Quality Management)",
+   "title": "Program/Project Manager (Kinaxis Program Manager)",
    "location": "KR-Osan-04 (3815)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555428687",
-   "posted": "2026-08-21",
+   "url": "https://careers.lamresearch.com/careers/job/1099555439689",
+   "posted": "2026-09-15",
+   "text": "Program and Project Management",
+   "id": "lamprogramprojectmanagerkinaxisprogrammanagerkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Continuous Improvement Expert (Quality Engineering)",
+   "location": "KR-Osan-04 (3815)",
+   "url": "https://careers.lamresearch.com/careers/job/1099556538735",
+   "posted": "2026-10-14",
    "text": "Quality Engineering",
-   "id": "lamsetfactorysupportengineersupplierqualitymanagementkrosan043815",
+   "id": "lamcontinuousimprovementexpertqualityengineeringkrosan043815",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Indirect Procurement Senior Category Manager LSP and Prof Svcs.",
+   "location": "KR-Yongin-03 (3259)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555953603",
+   "posted": "2026-09-10",
+   "text": "Operations",
+   "id": "lamindirectprocurementseniorcategorymanagerlspandprofsvcskryongin033259",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Field Process Engineer 4 (SKH Etch)",
+   "location": "KR-Icheon-02 (3213)",
+   "url": "https://careers.lamresearch.com/careers/job/1099553560744",
+   "posted": "2026-06-01",
+   "text": "Field Process Engineering",
+   "id": "lamfieldprocessengineer4skhetchkricheon023213",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Account Manager (SEC / Depo Operation Sales)",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099555739436",
+   "posted": "2026-08-28",
+   "text": "Sales/Account Management",
+   "id": "lamaccountmanagersecdepooperationsaleskryongin023821",
+   "sources": [
+    "회사 채용페이지"
+   ],
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "company": "lam",
+   "title": "Financial Analyst 3",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099556316755",
+   "posted": "2026-10-08",
+   "text": "Finance/Accounting",
+   "id": "lamfinancialanalyst3kryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -827,58 +944,6 @@
   },
   {
    "company": "lam",
-   "title": "Financial Analyst 3",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556316755",
-   "posted": "2026-10-08",
-   "text": "Finance/Accounting",
-   "id": "lamfinancialanalyst3kryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Indirect Procurement Senior Category Manager LSP and Prof Svcs.",
-   "location": "KR-Yongin-03 (3259)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555953603",
-   "posted": "2026-09-10",
-   "text": "Operations",
-   "id": "lamindirectprocurementseniorcategorymanagerlspandprofsvcskryongin033259",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Account Manager (SEC / Depo Operation Sales)",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099555739436",
-   "posted": "2026-08-28",
-   "text": "Sales/Account Management",
-   "id": "lamaccountmanagersecdepooperationsaleskryongin023821",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
-   "title": "Field Process Engineer 4 (SKH Etch)",
-   "location": "KR-Icheon-02 (3213)",
-   "url": "https://careers.lamresearch.com/careers/job/1099553560744",
-   "posted": "2026-06-01",
-   "text": "Field Process Engineering",
-   "id": "lamfieldprocessengineer4skhetchkricheon023213",
-   "sources": [
-    "회사 채용페이지"
-   ],
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "company": "lam",
    "title": "Field Service Engineer (경력/Clean/Sabre)",
    "location": "KR-Icheon-01 (3203)",
    "url": "https://careers.lamresearch.com/careers/job/1099552517601",
@@ -892,12 +957,12 @@
   },
   {
    "company": "lam",
-   "title": "FSE-DataAnalyst",
-   "location": "KR-Yongin-02 (3821)",
-   "url": "https://careers.lamresearch.com/careers/job/1099556396319",
-   "posted": "2026-10-06",
+   "title": "Field Service Engineer (Sabre)",
+   "location": "KR-Icheon-01 (3203)",
+   "url": "https://careers.lamresearch.com/careers/job/1099550504402",
+   "posted": "2025-11-17",
    "text": "Field Service Engineering",
-   "id": "lamfsedataanalystkryongin023821",
+   "id": "lamfieldserviceengineersabrekricheon013203",
    "sources": [
     "회사 채용페이지"
    ],
@@ -918,12 +983,12 @@
   },
   {
    "company": "lam",
-   "title": "Field Service Engineer (Sabre)",
-   "location": "KR-Icheon-01 (3203)",
-   "url": "https://careers.lamresearch.com/careers/job/1099550504402",
-   "posted": "2025-11-17",
+   "title": "FSE-DataAnalyst",
+   "location": "KR-Yongin-02 (3821)",
+   "url": "https://careers.lamresearch.com/careers/job/1099556396319",
+   "posted": "2026-10-06",
    "text": "Field Service Engineering",
-   "id": "lamfieldserviceengineersabrekricheon013203",
+   "id": "lamfsedataanalystkryongin023821",
    "sources": [
     "회사 채용페이지"
    ],
@@ -1041,7 +1106,7 @@
   },
   "lam": {
    "ok": true,
-   "count": 62,
+   "count": 67,
    "msg": ""
   },
   "amat": {
