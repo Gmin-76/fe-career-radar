@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:49:18.392133+00:00",
+ "updated": "2027-01-02T01:50:55.901240+00:00",
  "items": {
   "tel": [
    {
@@ -53,10 +53,10 @@
   ],
   "asml": [
    {
-    "title": "마이크론 2%↓…SK하닉·ASML 10조원 계약에 과잉공급 우려",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yQ1RBeU9Ta3laOHk5d2VSckJoUEhReEFJak9hODRlQ29uUi13YWEwYTRHNGdjbDF4M2F5eDltcnBZRkNlbGJFeC1zXzJvUzNCRFo2YXVWMGpSTGVVRkRMamZjbDEyUmJE0gFuQVVfeXFMTmxtVjRGWE1Hdzh3aWJFMlk3UTFmdEkxcXo4UklSMTB5eVhLdlhYcldHY1JmMGhmd0N1a3dqTjJvUzhKYy16LWh4R1JkUzkzM2YyQXB3MmJzVTZFOVhVclVwOXFjSHZ2MlYtSmZCOHc?oc=5",
-    "source": "머니투데이",
-    "date": "2027-01-01T09:02:56+09:00"
+    "title": "ASML 장비 대체 비용 59% 폭등…중국 반도체 독립에 제동",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RkdQX1FfaE56VmRpdWxhWjM3T0hoWTlNZUdybmpvTUJaRnNfYktCNlZTRkk4bnBDWk9vNmVOTHhYbVVMODIyTGZ1X0VuRnNWZXNiTDg3X3hPTk1CWXpiUllkOEVDQVk?oc=5",
+    "source": "제민일보",
+    "date": "2027-01-02T09:10:13+09:00"
    },
    {
     "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목",
@@ -83,25 +83,31 @@
     "date": "2026-12-31T16:31:55+09:00"
    },
    {
+    "title": "SK하이닉스, ASML 노광장비에 21조원…AI 메모리 승부수",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQ0dHcVBQM1RFLWtXWVF4aC04NTNpZDJ1Mm4wMWNWZGNNSHU4c0hfWXp4c01qZndqUDIzV0dxTm9xdWhWVDJBNXRJcXY2NUFzSlh4a1IxWHpGdmRZeW5jVFFkeXRwMXlWY1libg?oc=5",
+    "source": "미래경제",
+    "date": "2026-12-31T13:05:00+09:00"
+   },
+   {
     "title": "SK하이닉스, ASML 노광장비에 21조원 투자…AI 메모리 생산 기반 확대",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10dzM4WUthdHVwS1FWQmpmamY3bHpqTkVFSzdqeXBCTHFVXzk3ZmcxWFZ6aW9FaWFBN3hSM1plVVBDbzZhM2NuMUpFcENFU2tVYkw0dERjTTg2US1kT1Y5ZllFWTVMM0RseGg2dW1wS3A?oc=5",
     "source": "Korea IT Times",
     "date": "2026-12-31T12:41:53+09:00"
    },
    {
-    "title": "SK하이닉스 ASML 반도체 장비 구매가 메모리 투자 경쟁 촉발할까, 외신 \"공급 과잉 가능성\"",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wVExaLWJxRVBBUXJ1QTVRa0JwOTU5VGRkMFA1cXJwOURyS2FVZkJZdFVoMnRpbjZqMktBRldLamZaMC1Rc2Rpc1Y0RDdMLWdSVVFDbkJTcXN1RUtoaEdNZzFfRHlfeWI4ZlBRazEyZ2lQeXM?oc=5",
-    "source": "비즈니스포스트",
-    "date": "2026-12-31T10:06:24+09:00"
-   },
-   {
-    "title": "SK하이닉스 노광장비 9.3조 구매…올해 ASML 두 번째",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zUGF5NUFGMkJlTUFXV1pnMGZnUXlkWXQ1VzFHSVE3M2FaMVdHaV9xdS1OUEQzRWdmYkM5em8zQVI0aVota3BINHV1OHVYYXFYOC1sZDJnb0FIbXpKcGFFcHZYNnFwdE5L?oc=5",
-    "source": "자본시장뉴스",
-    "date": "2026-12-31T09:50:00+09:00"
+    "title": "마이크론 2%↓…SK하닉·ASML 10조원 계약에 과잉공급 우려",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yQ1RBeU9Ta3laOHk5d2VSckJoUEhReEFJak9hODRlQ29uUi13YWEwYTRHNGdjbDF4M2F5eDltcnBZRkNlbGJFeC1zXzJvUzNCRFo2YXVWMGpSTGVVRkRMamZjbDEyUmJE0gFuQVVfeXFMTmxtVjRGWE1Hdzh3aWJFMlk3UTFmdEkxcXo4UklSMTB5eVhLdlhYcldHY1JmMGhmd0N1a3dqTjJvUzhKYy16LWh4R1JkUzkzM2YyQXB3MmJzVTZFOVhVclVwOXFjSHZ2MlYtSmZCOHc?oc=5",
+    "source": "머니투데이",
+    "date": "2026-12-31T11:35:46+09:00"
    }
   ],
   "lam": [
+   {
+    "title": "램리서치, 뉴욕 증시서 2%대 하락 마감",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10YnVJdFRUWFVJanBPMnlvTXpBOE5IT3AzaXpWYkgzWUxERVNfb01rTXZSSWNJeTdTV0g3U1RQTC1TVzdwMUNiajA2SQ?oc=5",
+    "source": "재경일보",
+    "date": "2027-01-02T06:52:00+09:00"
+   },
    {
     "title": "램리서치, 연말 거래서 2.02% 하락하며 장 마감",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fMU9ESlFjM3hJS0dyR0Q4MWNfcXBhbmdESXF4RFEydTR3dlRiVTZ5RE5BWE9RVTg3Wi1RMGxQTktFb3JLZk82NlFFYw?oc=5",
@@ -127,6 +133,12 @@
     "date": "2027-01-01T00:16:33+09:00"
    },
    {
+    "title": "KLA Is Down 54% From Its June High. What Will It Take to Get Back to $300?",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHhGNldiNVdmTzRHYWhoMHFyY3g0aEdPRkJ4RjYzUG9HSzdTVmFjUXBWaUpkTmFWcEhodUx6dzhYUGRydTZIX1NyWTc3YzFMRWdtRUxvcUZjQm5GRzFmd1E4MWFEU1BGX3JncjRPc3U5d3hBM2xVSDY3dDd6OGZ4MGNCNnowQ28yd3NzeXI2ZWV6Uzc0Nk1lZTJyVUlnTjUw?oc=5",
+    "source": "TIKR.com",
+    "date": "2026-12-31T18:45:00+09:00"
+   },
+   {
     "title": "램 리서치(LRCX)의 주가는 미래 현금 흐름에 비추어 볼 때 적정 수준인가?",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRm5abS1WWXZrSTBwanlGNWFIdnZNTjJjOHdWcVRieGlSTWJERzJVVUJYc29PTmdpcmpJZkFFNFoyUjdBbUpic1ZCcUV4V2FoZ3dMUGR6ZThXN3lndldpOHVyc0lFbVpOYjVwaTNHUUZHSUd6MjFxUGRFUU8xSEV6QkJzVEQ1NXdqS0RhRlNDY0RTZi0wNFIwSEZMZk_SAaIBQVVfeXFMTkFIeTB3c3p3MXREQlNCX25PM0gwRFd0Qlp2bDE3UzhrOXlNUEpTY2ozaVgxTnJYMmx2UXVheFhDcl96RTJfRUMtVnF3bDgtd2x1MTloN29QQTZSd0QwVTBhb05fMXQxTEhRWTNuNGt6Ym5FcHFmYTc1UnZiRUJqN2FrWWMtMHhqXzdBRjhnY2ROZWw5a0Y4SXFBb2lZZmp6aWl3?oc=5",
     "source": "Simply Wall St",
@@ -137,21 +149,21 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbzUzRnp1QUhURExtR2pRNERuZTFmelhDanlDeElHVzJoM3hNWEFKV2tzMThYRjA2OEJCRWM1MGQtRFFaU1JQOTV6cGc1RFhtRFl5MnA5UERTTS11R3ZhUDhkTWVRNnBmR2xaeHhLZ1lDVFFQZUhvTzBYSE90VlNNc1RkQ1pobXJmQjZEZG5iV19GaEpEZEl3amwtZXpFYmV3V3dsclFRSQ?oc=5",
     "source": "TIKR.com",
     "date": "2026-12-31T08:47:41+09:00"
-   },
-   {
-    "title": "David Tepper and Other Big Funds Piled Into Chip Stocks. Credo Is Down 54% Since. Time to Buy?",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2Q4ZG1EX1U2amtxdGZZLTYzZmwxcm1GandzbzV4REV6elVFSW9zT1RyaUtHdGUzWTJhN3lVa3JhZDZYYmF1elpZRm9GWTVoTjRlbWVJbndKMjZoemIyZi1uM2h6NDRtUVBkNUJydXdXN0EtWlB4QkdtWVU4WENtd1dJUnBiSk1Fcll2TWdVcFl4SS11OHJwRnNRcHpHeVVpNUkxRUg3Zmk3c0QyVmYxMC1hc0JsQnFwZlJjYw?oc=5",
-    "source": "TIKR.com",
-    "date": "2026-12-31T08:47:41+09:00"
-   },
-   {
-    "title": "David Tepper and 11 Other Big Funds Bought ASML Last Quarter. It’s Down 24% Since. Time to Buy?",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVll3M2k5ZGpTOUZnbEE0eG1uT1lJTUJPQ2Z4Z29kVkhkVmpCaGU4TDV3UmFIWnVTaVptVVhZV0JGOENWZ1ZwX2pLQ1FiZE9FQV9faHlPUXI0ZkR6a1VTaUl0Uk5lbVpzb3k0OE1tTWlERmMxY09wUmszR3I5amdvMkJjRVY5dS1vcmJLYXFoVXkxVS1Rbmc4ZXEweTluSEVhTWVEcWRhWGN4SW43cjNMaEx0SGVQcDY1czM4?oc=5",
-    "source": "TIKR.com",
-    "date": "2026-12-31T08:47:41+09:00"
    }
   ],
   "amat": [
+   {
+    "title": "어플라이드 머티어리얼즈 주가 하락 마감하며 장 마쳐",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nRkl2cTdJRkM4ajRCRWxPeS0yb1BCWFRCRmVmNEZLYno4R2JuQ2d4YThhWHpBOEdVZFN1VzRrSFFCLWRvQVlKVG9FQQ?oc=5",
+    "source": "재경일보",
+    "date": "2027-01-02T07:08:00+09:00"
+   },
+   {
+    "title": "[신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBMzNmdkw3anRINERTWkZFbU54T0xCNGVQS2JNV1F6SFU0Q3JBeGpqem5vcUZXYTZnMFZ3VlZyblEwN3hhaEVzVzhUSXRKQQ?oc=5",
+    "source": "전자신문",
+    "date": "2027-01-01T19:49:29+09:00"
+   },
    {
     "title": "中 반도체 업계, 중고 장비 뜯어 부품 조달…외국 장비 의존 여전",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CU0Y3U0hmRmpkeUdYZl8wenh6aGU2QUpza1Z4djZNUWsxSk15ekFNdXR2QV9kVXhNZGN0dm9fVVczdU5VeWFUdHZMY19aYWpScEpjUQ?oc=5",
@@ -171,6 +183,12 @@
     "date": "2027-01-01T07:00:00+09:00"
    },
    {
+    "title": "美 반도체 수출 통제법 발효 임박…AI 반도체·희토류 시장 긴장",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5taVhTVU01NFgwNmNVTzVGWEs2bVZHelV6WURmMWFtWVVkLVVZX0QwMS1oeFdxaVNUWVRKQ2lKUEcyYmhpMFoxQ3RlS3RCUHV5ejJhVGxSRk9EX2g1Q01sc1lhOTdTN2R5a0tFekNpTjPSAXRBVV95cUxOLVRQZm5PcGxQYUMwOW1RSTBvdW1ISHNhbm93QzRlWFNSRlhtd0JuRGxlcncydmRSU3BhZjRuMmVOTmRxd21BMFAtM21WWG1zbVB2bURpdzczeG03aUZCb1NYbjl5ejh2MjI2eDludnNjNE5EMQ?oc=5",
+    "source": "더페어",
+    "date": "2027-01-01T00:00:00+09:00"
+   },
+   {
     "title": "중국 반도체 공장 부품난 심화… SMIC 유지보수 업체, 중고 장비 해체해 부품 확보",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QYnc1ZkdWYi1ITUlrWGQzLU95ajlnR3dnSHR0RFJtTEFHUDZfMWtRT29fZzFDV3RsNDFfRVlKaG5KcE1JY1lHSlExSFBWSi1IbDBpZ2t1Z2dVa2UzTG1OUWJlYnpPMEhvOWVNN01LcWplUm1vQW0tWXR4OA?oc=5",
     "source": "VOCO News",
@@ -181,24 +199,6 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aRzNCZkRTM3RNTFA2U0VKNzROSHZ0TTFzYnV3SEdGcmNCSllNUktRYk5GUURhZVVIcW5PZGF4MVF5eUY1eGNOd21rclpfWW9xRmw1T011RENScDJBQzhNd0YtNnhlZnlhNHRQN0FKX3BOQQ?oc=5",
     "source": "https://www.newscenterkorea.com/",
     "date": "2026-12-31T17:27:04+09:00"
-   },
-   {
-    "title": "한국서 9조원 벌고도…韓 정부에 '1000억' 달라는 이 회사",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81THU5NjVmX0tRV3JlazROUHNZNFEwNEJWLWpaSjFVc2ppLTZGU01MT3U3dXJWcktYYno0SnVkWWlPaWxGYjFHY3llOWFJX3VPQ2hsMDFPcGdYZw?oc=5",
-    "source": "한국경제",
-    "date": "2026-12-31T16:33:23+09:00"
-   },
-   {
-    "title": "\"한국오면 1000억 쏩니다\"…반도체 '슈퍼乙' 모시기 경쟁",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91clVsVjNheWJjNENkLW12eWFDVmlkRGhzZnBXTnpqRk8xYVdEcWJCN3dKUUhaa28yNmVWQ2JaNFNNWk9HYTcyRS1ZLWNoanpEVTlHSHJyMGFWUQ?oc=5",
-    "source": "한국경제",
-    "date": "2026-12-31T14:32:50+09:00"
-   },
-   {
-    "title": "용인산 HBM 10월 수출 전망…'반도체 수도' 도약",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hVE8wVVVDdTBTand3NERKU2VrelFvQVhkTFhGLV9lTmdBR25qcGdPRnIzV0pEUWxHNnd5YnBNS21jejJUYnZWa2ZuVzBQOVdXNlcxOV9idWNBUQ?oc=5",
-    "source": "한국경제",
-    "date": "2026-12-31T14:10:08+09:00"
    }
   ],
   "adv": [
